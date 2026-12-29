@@ -1,0 +1,32 @@
+{
+  "name": "wishmenewyear2027",
+  "version": "1.0.0",
+  "description": "React-powered personalized New Year wish page.",
+  "main": "script.jsx",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shaan9984/wishmenewyear2027.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Shaan9984/wishmenewyear2027/issues"
+  },
+  "homepage": "https://github.com/Shaan9984/wishmenewyear2027#readme",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  }
+}
